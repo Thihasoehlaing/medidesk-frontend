@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Clinical Calm theme (light, hospital-like) */
+:root {
+  --md-bg: 248 250 252;        /* slate-50 */
+  --md-surface: 255 255 255;   /* white */
+  --md-border: 226 232 240;    /* slate-200 */
+
+  --md-text: 15 23 42;         /* slate-900 */
+  --md-muted: 71 85 105;       /* slate-600 */
+
+  --md-primary: 14 116 144;    /* cyan-700 */
+  --md-primary-2: 13 148 136;  /* teal-600 */
+  --md-danger: 220 38 38;      /* red-600 */
+
+  --md-shadow: 15 23 42;       /* slate-900 */
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: rgb(var(--md-bg));
+  color: rgb(var(--md-text));
+}
+
+/* nice selection */
+::selection {
+  background: rgba(14, 116, 144, 0.2);
+}
